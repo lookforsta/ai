@@ -3,7 +3,7 @@ import FormalConjectures.ErdosProblems.«1074»
 open Nat Erdos1074
 
 set_option maxRecDepth 100000 in
- theorem OMA.solution : type_of% @Erdos1074.erdos_1074.variants.PillaiPrimes_init := by
+theorem OMA.solution : type_of% @Erdos1074.erdos_1074.variants.PillaiPrimes_init := by
   let P := fun n : ℕ => n.Prime ∧ ∃ m < n, 1 ≤ m ∧ ¬ n % m = 1 % m ∧ n ∣ m ! + 1
   have e : PillaiPrimes = P := by
     ext n
